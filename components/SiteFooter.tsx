@@ -7,11 +7,14 @@ export function SiteFooter() {
       <div className="ab-footer-inner">
         <div className="ab-footer-brand">
           <Link className="ab-footer-logo" href="/">
-            <img src="/assets/mark.svg" alt="" width={22} height={22} />
-            <span>Construction Drive Review</span>
+            <img
+              src="/assets/logos/truthbusters.in.png"
+              alt="Truthbusters.in Construction Review"
+              style={{ height: 42, width: 'auto', objectFit: 'contain' }}
+            />
           </Link>
           <span className="ab-footer-copy">
-            © 2026 Construction Drive Review. All rights reserved.
+            © 2026 Truthbusters.in Construction Review. All rights reserved.
           </span>
         </div>
 

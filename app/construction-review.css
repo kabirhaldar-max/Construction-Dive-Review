@@ -3416,7 +3416,8 @@ select:hover { border-color: var(--cr-teal); }
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  min-height: 70px;
+  min-height: 80px;
+  padding-block: 6px;
 }
 
 .gcr-brand {
@@ -3425,6 +3426,20 @@ select:hover { border-color: var(--cr-teal); }
   gap: 12px;
   text-decoration: none;
   flex-shrink: 0;
+}
+
+.gcr-brand-logo {
+  height: 64px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .gcr-brand-logo {
+    height: 48px;
+  }
 }
 
 .gcr-brand-code {

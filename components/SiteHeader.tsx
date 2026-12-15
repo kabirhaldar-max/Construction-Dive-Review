@@ -41,14 +41,12 @@ export function SiteHeader() {
     <>
       <header className="gcr-header">
         <div className="gcr-container gcr-header-inner">
-          <Link className="gcr-brand" href="/" aria-label="Construction Drive Review home">
-            <span className="gcr-brand-code">CDR</span>
-            <span className="gcr-brand-divider" aria-hidden="true" />
-            <span className="gcr-brand-sub">
-              <span>Construction</span>
-              <span>Drive</span>
-              <span>Review</span>
-            </span>
+          <Link className="gcr-brand" href="/" aria-label="Truthbusters.in Construction Review home">
+            <img
+              src="/assets/logos/truthbusters.in.png"
+              alt="Truthbusters.in Construction Review"
+              className="gcr-brand-logo"
+            />
           </Link>
 
           <nav className="gcr-nav" aria-label="Primary navigation">
